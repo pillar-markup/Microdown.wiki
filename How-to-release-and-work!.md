@@ -9,7 +9,7 @@
   - Checkout development
   - Merge "harvestFromPharoXXX" into development
 
-##Freeze for release MD
+## Freeze for release MD
   "Precondition: Fixes from pharo have been harvested"
   - Take the latest Pharo image
   - Checkout branch release
